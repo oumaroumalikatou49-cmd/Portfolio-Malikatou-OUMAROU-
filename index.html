@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OUMAROU Malikatou - Portfolio Développeur</title>
+    
+    <!-- Lien vers la police Poppins (Google Fonts) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Lien vers votre fichier CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. Navigation et Header -->
+    <header class="navbar">
+        <div class="logo">OUMAROU MALIKATOU</div>
+        <nav>
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#a-propos">À propos</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Section 1 : Accueil / Hero Section -->
+    <section id="accueil" class="hero-section">
+        <div class="hero-content">
+            <h1 class="main-title">Je suis <span id="prenom-dyn">Malikatou</span>, Développeur en devenir passionné par le web et le design graphic !</h1>
+            <a href="#projets" class="btn-main">Voir mes projets</a>
+        </div>
+        <div class="hero-image">
+            <img src="Programming coding background.jfif" alt="Programming coding background.jfif" class="illustration-dev">
+        </div>
+    </section>
+
+    <!-- Section 2 : À Propos -->
+    <section id="a-propos" class="about-section background-light">
+        <h2 class="section-title">À propos</h2>
+        <div class="about-content">
+            <div class="text-content">
+                <p>Je m'appelle Oumarou Malikatou, passionnée par la création des sites web et de visuels modernes et interactifs.</p>
+                <p>Je suis actuellement étudiante en formation dans le domaine du développement web, un programme de formation des métiers du numérique instauré par l'OIF.</p>
+                <p>Je cherche à améliorer mes compétences en JavaScript, HTML et CSS. J'adore transformer mes idées en projets concrets et expérimenter avec les nouvelles technologies.</p>
+                <a href="Curriculum Vitae Malikatou Oumarou.pdf" download class="btn-secondary">Télécharger mon CV</a>
+            </div>
+            <div class="profile-photo">
+                <img src="Photo pro.jpg" alt="Photo de profil d'OUMAROU Malikatou">
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3 : Mes Projets -->
+    <section id="projets" class="projects-section">
+        <h2 class="section-title">Mes Projets</h2>
+        <div class="projects-grid">
+            
+            <div class="project-card">
+                <h3>Réalisation JavaScript</h3>
+                <p>Réalisation d'un calculateur interactif en JavaScript.</p>
+                <div class="tags">
+                    <span>#Javascript</span>
+                </div>
+                <a href="https://oumaroumalikatou49-cmd.github.io/Calculateur-Javasript/" target="_blank" class="btn-card">Voir</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Temps Réel</h3>
+                <p>Projet Temps Réel utilisant JavaScript pour des mises à jour dynamiques.</p>
+                <div class="tags">
+                    <span>#Javascript</span>
+                </div>
+                <a href="https://oumaroumalikatou49-cmd.github.io/Temps-r-el-/" target="_blank" class="btn-card">Voir</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Visuel de Propagande</h3>
+                <p>Création d'un visuel de propagande pour une soirée cinéma.</p>
+                <div class="tags">
+                    <span>#Photoshop</span>
+                </div>
+                <a href="Visuel 2.jpg" target="_blank" class="btn-card">Voir</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Section 4 : Compétences -->
+    <section id="competences" class="skills-section background-light">
+        <h2 class="section-title">Mes Compétences</h2>
+        <div class="skills-container">
+            <div class="skills-group">
+                <h3>Soft Skills (70%)</h3>
+                <div class="skill-bar">
+                    <p>Gestion de projet</p>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 70%;"></div></div>
+                </div>
+                <div class="skill-bar">
+                    <p>Résolution de problème</p>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 70%;"></div></div>
+                </div>
+                <div class="skill-bar">
+                    <p>Adaptabilité</p>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 70%;"></div></div>
+                </div>
+            </div>
+
+            <div class="skills-group">
+                <h3>Hard Skills (30%)</h3>
+                <div class="skill-bar">
+                    <p>HTML</p>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 30%;"></div></div>
+                </div>
+                <div class="skill-bar">
+                    <p>CSS</p>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 30%;"></div></div>
+                </div>
+                <div class="skill-bar">
+                    <p>JavaScript</p>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 30%;"></div></div>
+                </div>
+                <div class="skill-bar">
+                    <p>VS Code</p>
+                    <div class="bar-bg"><div class="bar-fill" style="width: 30%;"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5 : Contact -->
+    <section id="contact" class="contact-section">
+        <h2 class="contact-title">Vous avez un projet en tête ? N'hésitez pas à me <span class="accent-color">contacter</span></h2>
+        <form class="contact-form" id="contactForm">
+            <div class="form-row">
+                <input type="text" id="prenom" name="prenom" placeholder="Votre prénom (John)" required>
+                <input type="text" id="nom" name="nom" placeholder="Votre nom (Rarmaliza)" required>
+            </div>
+            <input type="text" id="sujet" name="sujet" placeholder="Votre sujet (Développement d'un site vitrine)" required>
+            <textarea id="message" name="message" rows="6" placeholder="Écrivez votre message ici..." required></textarea>
+            <button type="submit" class="btn-main">Envoyer</button>
+            <p id="validation-message" class="hidden"></p>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p class="designer-info">Designed by OUMAROU Malikatou with HTML CSS JS</p>
+        <p class="copyright">Tous droits réservés - 2025</p>
+    </footer>
+
+    <!-- Lien vers votre fichier JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
